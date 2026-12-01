@@ -14,6 +14,3 @@ node_modules/
 .DS_Store
 Thumbs.db
 
-# Test artifacts
-test-manifest.json
-index.js
